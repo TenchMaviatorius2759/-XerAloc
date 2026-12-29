@@ -1,6 +1,6 @@
 # MiXplorer APK static recovery → Amaze File Manager
 
-**Scope:** static metadata and DEX symbol recovery from locally supplied `MiXplorer_v6.72.4_B26122710.apk`. This is not a full decompilation or cryptographic decryption, and cannot restore a lost GitHub password.
+**Scope:** reproducible read-only analysis and technical documentation from locally supplied `MiXplorer_v6.72.4_B26122710.apk`. Complete Dalvik method-body disassembly and resource/ELF analysis were performed locally; this repository only contains safe tooling and documentation, not the proprietary binary output. This does not restore original Java/Kotlin/C++ code or lost GitHub credentials.
 
 ## Verified baseline
 
@@ -11,6 +11,15 @@
 - Static evidence for Shizuku, FTP/SFTP/SMB/HTTP/DLNA, cloud and archive systems. Static evidence does not establish operational functionality.
 
 The APK contains `.pk8` private-key-formatted assets. These files, the APK itself, and raw proprietary bytecode are deliberately **not published** in this public repository.
+
+## Extended recovery (2026-12-30)
+
+- **5,403** class definitions, **31,087** declared methods and **29,798** method bodies fully traversed as Dalvik instructions; zero decoding errors after checking payload formats.
+- **945,919** instruction records or payload blocks; **135** binary Android XML documents decoded.
+- **1,953** resource IDs extracted and **12** ELF libraries disassembled (four ABIs).
+- Two embedded GZIP assets decoded (SQLite packages list of 3,381 rows; JavaScript). Four `.pk8` entries are valid unencrypted PKCS#8 keys and must not be published.
+- See [detailed report (Russian)](docs/DECOMPILATION_REPORT_RU.md) and [machine-readable results](docs/decompilation_summary.json).
+- Local private recovery bundle preserves all 562 APK files, code listings, resources and tools; not uploaded here due to public-repository exposure.
 
 ## Local usage
 
@@ -32,4 +41,4 @@ Symbol extraction writes class hierarchy, field identifiers, method signatures a
 
 Amaze File Manager is GPL-3.0-or-later: reimplement features using compatible libraries and independent code rather than copying unlicensed proprietary implementations. No Amaze source has been modified or built yet.
 
-**Status:** static analysis and DEX signature extraction tested locally. No full resource decompilation, emulator validation or installable APK build was performed.
+**Status:** Dalvik body disassembly, Android resource decoding, native ELF disassembly and APK extraction completed locally. No complete high-level Java/Kotlin/C++ source recovery, emulator validation, cryptographic runtime-string recovery or installable APK rebuild has been performed.

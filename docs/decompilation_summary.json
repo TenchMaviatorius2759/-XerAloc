@@ -1,0 +1,41 @@
+{
+  "analysis_date": "2026-12-30",
+  "source": "MiXplorer_v6.72.4_B26122710.apk",
+  "zip": {
+    "entries": 562,
+    "extracted": 562
+  },
+  "dex": {
+    "classes": 5403,
+    "declared_methods": 31087,
+    "methods_with_code": 29798,
+    "methods_without_code": 1289,
+    "field_declarations": 21001,
+    "method_ids": 36608,
+    "decoded_instructions_or_data_blocks": 945919,
+    "disassembly_errors": 0
+  },
+  "resources": {
+    "binary_xml_decoded": 135,
+    "plain_assets_xml": 1,
+    "resource_ids": 1953,
+    "resource_config_entries": 3014
+  },
+  "native": {
+    "elf_files": 12,
+    "assembly_outputs": 12,
+    "disassembly_failures": 0
+  },
+  "assets": {
+    "gzip_sqlite_packages4_rows": 3381,
+    "gzip_vkbeautify": "JavaScript",
+    "pk8_unencrypted_pkcs8_files": 4
+  },
+  "limitations": [
+    "Not original Java/Kotlin/C++ source",
+    "Not restored Gradle/Git history",
+    "Runtime string decryption not complete",
+    "No dynamic tests"
+  ],
+  "publication": "Public repository includes only documentation and safe scripts; binary recovery is private."
+}

@@ -1,0 +1,21 @@
+# Do not commit proprietary recovered code or credentials
+*.apk
+*.aab
+*.dex
+*.odex
+*.vdex
+*.so
+*.pk8
+*.pem
+*.keystore
+*.jks
+*.p12
+*.pfx
+.env
+.env.*
+private/
+symbols/
+recovered/
+__pycache__/
+*.pyc
+*.tsv

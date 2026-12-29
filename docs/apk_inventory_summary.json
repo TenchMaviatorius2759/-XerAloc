@@ -1,0 +1,37 @@
+{
+  "source": "MiXplorer_v6.72.4_B26122710.apk",
+  "sha256": "f53394575ca65b109069a91e7c313a6da771ccf2a84627eeb202a7599a7ca970",
+  "applicationId": "com.mixplorer",
+  "versionName": "6.72.4",
+  "versionCode": 26122710,
+  "minSdk": 9,
+  "targetSdk": 37,
+  "apkBytes": 8316879,
+  "uncompressedBytes": 17657947,
+  "zipEntries": 562,
+  "dexFiles": 1,
+  "nativeLibraries": 12,
+  "dex": {
+    "classes": 5403,
+    "types": 6896,
+    "fields": 21367,
+    "methods": 36608,
+    "strings": 39176,
+    "prototypes": 8674
+  },
+  "manifest": {
+    "permissions": 49,
+    "components": {
+      "activities": 28,
+      "services": 17,
+      "receivers": 6,
+      "providers": 3,
+      "exportedExplicitly": 45
+    }
+  },
+  "keyAssets": {
+    "pk8FileCount": 4,
+    "contentPublished": false
+  },
+  "limitations": "Static signals only; not decrypted source code, does not include credentials."
+}
